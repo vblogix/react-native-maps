@@ -42,4 +42,4 @@ yarn-error.log
 *.jsbundle
 
 # VSCode workspace settings
-.vscode
+config.bat
