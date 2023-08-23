@@ -42,7 +42,6 @@ yarn-error.log
 *.jsbundle
 
 # VSCode workspace settings
-.vscode
 
 # ts outDir
 lib/
@@ -50,3 +49,4 @@ lib/
 example/vendor/bundle/
 
 example/ios/Config.xcconfig
+config.bat
