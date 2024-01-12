@@ -59,7 +59,6 @@ yarn-error.log
 *.jsbundle
 
 # VSCode workspace settings
-.vscode
 
 # ts outDir
 lib/
@@ -77,3 +76,4 @@ example/ios/Config.xcconfig
 
 # testing
 /coverage
+config.bat
